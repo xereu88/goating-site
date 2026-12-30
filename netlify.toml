@@ -1,0 +1,4 @@
+# Plain HTML: nothing to build, publish the whole folder.
+[build]
+  publish = "."
+  command = ""
